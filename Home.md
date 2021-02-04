@@ -1,0 +1,8 @@
+<p align="center">
+  <img width="384" height="384" src="https://cdn.discordapp.com/attachments/669587583034064919/753223254474227762/icon.png">
+</p>
+
+<h1 align="center">EarlyGame</h1>
+<p align="center">A Fabric mod focusing on changing early game aspects to make the game feel more "realistic". This wiki will guide you on the usage of this mod.</p>
+
+(woops, this wiki is still in development!)
