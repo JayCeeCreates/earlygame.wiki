@@ -2,7 +2,10 @@
 
 Well, if you've used _No Tree Punching_ and/or _Natural Progression_, you would feel familiar with how this mod will play. Otherwise, here's a brief description of the gameplay.
 
-## Rock and stick generation
+## Contents
+* <a href="#rock">Rock and stick generation</a>
+
+<a name="rock"><h2>Rock and stick generation</h2></a>
 
 You spawn in the new world, and you immediately see a lot of rocks and sticks around you. They naturally spawn on the surface as the world is being generated. You can use them, along with flint that you get from gravel, to get started on your journey.
 
