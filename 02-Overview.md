@@ -28,7 +28,7 @@ You spawn in the new world, and you immediately see a lot of rocks and sticks ar
 
 <a name="craft"><h2>Use flint to craft makeshift tools.</h2></a>
 
-After getting flint, you can use it on top of any stone material to knap it. Starting from a knife, you can craft makeshift tools! Crafting guide can be found here (WIP).
+After getting flint, you can use it on top of any stone material to knap it. Starting from a knife, you can craft makeshift tools! Crafting guide can be found [here](https://github.com/JayCeeCreates/earlygame/wiki/05-Recipes).
 
 <details><summary>Show images</summary>
 <p align="center">
