@@ -2,10 +2,16 @@
 
 Glad you asked! While I did mention that you can use **Roughly Enough Items** for the in-game crafting guide, I should still provide these recipes for all of ya~
 
-## Contents
-* <a href="#crafting">Crafting</a>
-* <a href="#smelting">Smelting</a>
-* <a href="#smithing">Smithing</a>
+<table>
+<tr><td>
+<b>Contents</b>
+<ul>
+<li><a href="#crafting">Crafting</a></li>
+<li><a href="#smelting">Smelting</a></li>
+<li><a href="#smithing">Smithing</a></li>
+</ul>
+</td></tr>
+</table>
 
 <a name="crafting"><h2>Crafting</h2></a>
 <table align="center">
