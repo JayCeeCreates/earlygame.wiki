@@ -14,6 +14,7 @@ Glad you asked! While I did mention that you can use **Roughly Enough Items** fo
 </table>
 
 <a name="crafting"><h2>Crafting</h2></a>
+Recipes that can be done using the crafting table.
 <table align="center">
 <tr>
 <th>Result</th>
@@ -138,9 +139,35 @@ Glad you asked! While I did mention that you can use **Roughly Enough Items** fo
 </table>
 
 <a name="smelting"><h2>Smelting</h2></a>
-(WIP)
+Items that can be obtained from smelting from furnace.
+<table align="center">
+<tr>
+<th>Result</th>
+<th>Recipe</th>
+<th>Result</th>
+<th>Recipe</th>
+</tr>
+<tr>
+<td>Andesite</td>
+<td><img src="https://media.discordapp.net/attachments/807114433787854868/807155107908288552/andesite.png"><br>Andesite Cobblestone</td>
+<td>Copper Ingot*</td>
+<td><img src="https://media.discordapp.net/attachments/807114433787854868/807152690286952488/copper_ingot.png"><br>Copper Ore</td>
+</tr>
+<tr>
+<td>Diorite</td>
+<td><img src="https://media.discordapp.net/attachments/807114433787854868/807155109586272316/diorite.png"><br>Diorite Cobblestone</td>
+<td>Copper Nugget*</td>
+<td><img src="https://media.discordapp.net/attachments/807114433787854868/807152480773079110/smelt.gif"><br>Any copper tool/armor</td>
+</tr>
+<tr>
+<td>Granite</td>
+<td><img src="https://media.discordapp.net/attachments/807114433787854868/807155111523647498/granite.png"><br>Granite Cobblestone</td>
+</tr>
+</table>
+<p align="center"><i>* Can also be done in blasting furnace</i></p>
 
 <a name="smithing"><h2>Smithing</h2></a>
+Netherite tools obtained using the smithing table.
 <table align="center">
 <tr>
 <th>Result</th>
