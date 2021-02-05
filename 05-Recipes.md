@@ -20,7 +20,7 @@ Glad you asked! While I did mention that you can use **Roughly Enough Items** fo
 <td>Andesite Cobblestone</td>
 <td><img src="https://media.discordapp.net/attachments/807114433787854868/807131632485924885/andesite.png"><br>4 Andesite Rocks, shaped</td>
 <td>Copper Ingots from Block</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807136674668216410/copper_ingot_from_block.png"><br>Copper Block</td>
+<td><img src="https://media.discordapp.net/attachments/807114433787854868/807136674668216410/copper_ingot_from_block.png"><br>Copper Block, shapeless</td>
 </tr>
 <tr>
 <td>Diorite Cobblestone</td>
@@ -32,7 +32,7 @@ Glad you asked! While I did mention that you can use **Roughly Enough Items** fo
 <td>Granite Cobblestone</td>
 <td><img src="https://media.discordapp.net/attachments/807114433787854868/807131637187084298/granite.png"><br>4 Granite Rocks, shaped</td>
 <td>Copper Nuggets</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807136679084818452/copper_nugget_crafting.png"><br>Copper Ingot</td>
+<td><img src="https://media.discordapp.net/attachments/807114433787854868/807136679084818452/copper_nugget_crafting.png"><br>Copper Ingot, shapeless</td>
 </tr>
 <tr>
 <td>Sandstone </td>
@@ -41,6 +41,39 @@ Glad you asked! While I did mention that you can use **Roughly Enough Items** fo
 <tr>
 <td>Red Sandstone</td>
 <td><img src="https://media.discordapp.net/attachments/807114433787854868/807131639024189440/red_sandstone.png"><br>4 Red Sandstone Rocks, shaped</td>
+</tr>
+</table>
+
+<table align="center">
+<tr>
+<th>Result</th>
+<th>Recipe</th>
+<th>Result</th>
+<th>Recipe</th>
+</tr>
+<tr>
+<td>Flint Knife</td>
+<td><img src="https://media.discordapp.net/attachments/807114433787854868/807142705548492800/knife.png"><br>Flint Shard + Stick, shaped</td>
+<td>Copper Helmet</td>
+<td><img src="https://media.discordapp.net/attachments/807114433787854868/807143533696778270/helmet.png"><br>5 Copper Ingots, shaped</td>
+</tr>
+<tr>
+<td>Flint Axe</td>
+<td><img src="https://media.discordapp.net/attachments/807114433787854868/807142704009183242/axe.png"><br>Flint Shard + Lashing +<br>Stick, shaped</td>
+<td>Copper Chestplate</td>
+<td><img src="https://media.discordapp.net/attachments/807114433787854868/807143531852070912/chestplate.png"><br>8 Copper Ingots, shaped</td>
+</tr>
+<tr>
+<td>Flint Pickaxe</td>
+<td><img src="https://media.discordapp.net/attachments/807114433787854868/807142707414827008/pick.png"><br>2 Flint Shards + Lashing +<br>2 Sticks, shaped</td>
+<td>Copper Leggings</td>
+<td><img src="https://media.discordapp.net/attachments/807114433787854868/807143535454715924/leggings.png"><br>7 Copper Ingots + Stick, shaped</td>
+</tr>
+<tr>
+<td>Flint Saw</td>
+<td><img src="https://media.discordapp.net/attachments/807114433787854868/807142709029765140/saw.png"><br>2 Flint Shards + Lashing +<br>2 Sticks, shaped</td>
+<td>Copper Boots</td>
+<td><img src="https://media.discordapp.net/attachments/807114433787854868/807143530198859806/boots.png"><br>4 Copper Ingots, shaped</td>
 </tr>
 </table>
 
@@ -90,5 +123,24 @@ Glad you asked! While I did mention that you can use **Roughly Enough Items** fo
 <tr>
 <td>Copper Hoe</td>
 <td><img src="https://media.discordapp.net/attachments/807114433787854868/807139083716657162/hoe.png"><br>2 Copper Ingots + 2 Sticks, shaped</td>
+</tr>
+</table>
+
+## Smelting
+(WIP)
+
+## Smithing
+<table align="center">
+<tr>
+<th>Result</th>
+<th>Recipe</th>
+</tr>
+<tr>
+<td>Netherite Knife</td>
+<td><img src="https://media.discordapp.net/attachments/807114433787854868/807145038068056074/knife.png"><br>Diamond Knife + Netherite Ingot</td>
+</tr>
+<tr>
+<td>Netherite Saw</td>
+<td><img src="https://media.discordapp.net/attachments/807114433787854868/807145040014606336/saw.png"><br>Diamond Saw + Netherite Ingot</td>
 </tr>
 </table>
