@@ -2,8 +2,9 @@
 
 Not too much, but not too little. Here is the list.
 
-## Contents
-
+<table>
+<tr><td>
+<b>Contents</b>
 <ul>
 <li><a href="#blocks">Blocks</a></li>
 <ul>
@@ -24,6 +25,8 @@ Not too much, but not too little. Here is the list.
 <li><a href="#tools3">Vanilla materials</a></li>
 </ul>
 </ul>
+</td></tr>
+</table>
 
 <a name="blocks"><h2>Blocks</h2></a>
 
