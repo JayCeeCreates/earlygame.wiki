@@ -2,12 +2,18 @@
 
 Well, if you've used _No Tree Punching_ and/or _Natural Progression_, you would feel familiar with how this mod will play. Otherwise, here's a brief description of the gameplay.
 
-## Contents
-* <a href="#rock">Sticks and stones everywhere.</a>
-* <a href="#craft">Use flint to craft makeshift tools.</a>
-* <a href="#tool">You need the right tools to do the job.</a>
-* <a href="#copper">Make use of copper.</a>
-* <a href="#config">You are in control.</a>
+<table>
+<tr><td>
+<b>Contents</b>
+<ul>
+<li><a href="#rock">Sticks and stones everywhere.</a></li>
+<li><a href="#craft">Use flint to craft makeshift tools.</a></li>
+<li><a href="#tool">You need the right tools to do the job.</a></li>
+<li><a href="#copper">Make use of copper.</a></li>
+<li><a href="#config">You are in control.</a></li>
+</ul>
+</td></tr>
+</table>
 
 <a name="rock"><h2>Sticks and stones everywhere.</h2></a>
 
