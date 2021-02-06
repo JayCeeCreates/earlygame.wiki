@@ -50,6 +50,18 @@ We removed the most important mechanic on early-game Minecraft: punching wood. Y
 </p>
 </details>
 
+<a name="chop"><h2>There's a new way to chop wood.</h2>
+
+You don't have to craft a log into planks. Use your axe and interact with the wood block to chop it, and it will produce 2 to 4 planks. Do the same on the planks, and it will provide you with 1 or 2 sticks. If you use a saw, it will surely provide you the maximum amount.
+
+
+<details><summary>Show images</summary>
+<p align="center">
+<img src="https://media.discordapp.net/attachments/807114433787854868/807587343657205790/w4LsHj4DZ2.gif" width="50%">
+<img src="https://media.discordapp.net/attachments/807114433787854868/807588922653147176/YxlXnEAtKH.gif" width="50%">
+</p>
+</details>
+
 <a name="copper"><h2>Make use of copper.</h2></a>
 
 Wooden and stone tools are disabled, and copper tools are born. Copper tools are tiered exactly like the stone tools. This way, copper tools would feel like they actually have a use in early-game other than just a substitute for iron. Oh, and copper armor as well. The set is durable enough to be an early-game armor. You can find copper ores on the same level as iron ores.
@@ -62,7 +74,6 @@ Wooden and stone tools are disabled, and copper tools are born. Copper tools are
 <img src="https://media.discordapp.net/attachments/669587583034064919/806905169983307806/armor.gif" width="50%">
 </p>
 </details>
-
 
 <a name="config"><h2>You are in control.</h2></a>
 
