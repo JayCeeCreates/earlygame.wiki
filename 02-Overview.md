@@ -52,7 +52,7 @@ We removed the most important mechanic on early-game Minecraft: punching wood. Y
 
 <a name="chop"><h2>There's a new way to chop wood.</h2>
 
-You don't have to craft a log into planks. Use your axe and interact with the wood block to chop it, and it will produce 2 to 4 planks. Do the same on the planks, and it will provide you with 1 or 2 sticks. If you use a saw, it will surely provide you the maximum amount.
+You don't have to craft a log into planks. Use your axe and interact with the wood block while sneaking to chop it, and it will produce 2 to 4 planks. Do the same on the planks, and it will provide you with 1 or 2 sticks. If you use a saw, it will surely provide you the maximum amount.
 
 
 <details><summary>Show images</summary>
