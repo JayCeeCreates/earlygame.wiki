@@ -12,5 +12,3 @@
 <a href="https://fabricmc.net"><img src="https://img.shields.io/badge/modloader-fabric-blue?style=for-the-badge"></a>
 </p>
 
-<p align="center">(woops, this wiki is still in development!)</p>
-
