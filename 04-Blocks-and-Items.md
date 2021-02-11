@@ -20,9 +20,10 @@ Not too much, but not too little. Here is the list.
 </ul>
 <li><a href="#tools">Tools</a></li>
 <ul>
-<li><a href="#tools1">Copper tools</a></li>
-<li><a href="#tools2">Copper armor</a></li>
-<li><a href="#tools3">Vanilla materials</a></li>
+<li><a href="#tools1">Flint tools</a></li>
+<li><a href="#tools2">Copper tools</a></li>
+<li><a href="#tools3">Copper armor</a></li>
+<li><a href="#tools4">Vanilla materials</a></li>
 </ul>
 </ul>
 </td></tr>
@@ -90,7 +91,18 @@ The copper ingot is a product of smelted copper ore and can be used to craft a v
 
 <a name="tools"><h2>Tools</h2></a>
 
-<a name="tools1"><h3>Copper tools</h3></a>
+<a name="tools1"><h3>Flint tools</h3></a>
+
+These are makeshift tools that you make using sticks, flint shards, and some lashing. These guys have very little durability, but it is enough to provide you a decent start for your early game progression, so use them while you still can.
+
+* Flint Pickaxe
+* Flint Axe
+* Flint Knife
+* Flint Saw
+
+<p align="center"><img src="https://media.discordapp.net/attachments/807114433787854868/807114554802438154/flint_tools.png"></p>
+
+<a name="tools2"><h3>Copper tools</h3></a>
 
 Copper tools are tiered exactly with the stone tools and thus cannot be used to mine diamonds, of course. Copper was introduced officially in a 1.17 snapshot, but as of this writing, there are no tools and weapons present for the copper variant yet.
 
@@ -104,7 +116,7 @@ Copper tools are tiered exactly with the stone tools and thus cannot be used to 
 
 <p align="center"><img src="https://media.discordapp.net/attachments/807114433787854868/807115805565124658/copper_tools.png"></p>
 
-<a name="tools2"><h3>Copper armor</h3></a>
+<a name="tools3"><h3>Copper armor</h3></a>
 
 Copper armor is set to be stronger than golden armor but weaker than iron armor. Just the right balance for the early game.
 
@@ -115,7 +127,7 @@ Copper armor is set to be stronger than golden armor but weaker than iron armor.
 
 <p align="center"><img src="https://media.discordapp.net/attachments/807114433787854868/807114549022031902/copper_armor.png"></p>
 
-<a name="tools3"><h3>Vanilla materials</h3></a>
+<a name="tools4"><h3>Vanilla materials</h3></a>
 
 Knives and saws are new tools added for vanilla materials as well. They basically have the same crafting recipes. Knives are weaker versions of swords, but they have a faster swing cooldown. Additionally, it can be used for breaking grass to collect plant fiber used for crafting lashing. Saws are alternatives to axes, but using them for chopping wood will surely yield you the maximum amount of drop.
 
