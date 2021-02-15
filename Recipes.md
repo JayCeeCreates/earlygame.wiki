@@ -26,25 +26,25 @@ Recipes that can be done using the crafting table.
 <td>Cobblestone</td>
 <td><img src="https://media.discordapp.net/attachments/807114433787854868/807131634339282954/cobble.png"><br>4 Stone Rocks, shaped</td>
 <td>Copper Block</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807136671602573342/copper_block.png"><br>9 Copper Ingots</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/copper/copper_block.png"><br>9 Copper Ingots</td>
 </tr>
 <tr>
 <td>Andesite Cobblestone</td>
 <td><img src="https://media.discordapp.net/attachments/807114433787854868/807131632485924885/andesite.png"><br>4 Andesite Rocks, shaped</td>
 <td>Copper Ingots from Block</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807136674668216410/copper_ingot_from_block.png"><br>Copper Block, shapeless</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/copper/copper_ingot_from_block.png"><br>Copper Block, shapeless</td>
 </tr>
 <tr>
 <td>Diorite Cobblestone</td>
 <td><img src="https://media.discordapp.net/attachments/807114433787854868/807131635568607252/diorite.png"><br>4 Diorite Rocks, shaped</td>
 <td>Copper Ingots from Nuggets</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807136676912037908/copper_ingot_from_nugget.png"><br>9 Copper Nuggets</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/copper/copper_ingot_from_nugget.png"><br>9 Copper Nuggets</td>
 </tr>
 <tr>
 <td>Granite Cobblestone</td>
 <td><img src="https://media.discordapp.net/attachments/807114433787854868/807131637187084298/granite.png"><br>4 Granite Rocks, shaped</td>
 <td>Copper Nuggets</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807136679084818452/copper_nugget_crafting.png"><br>Copper Ingot, shapeless</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/copper/copper_nugget_crafting.png"><br>Copper Ingot, shapeless</td>
 </tr>
 <tr>
 <td>Sandstone </td>
@@ -65,27 +65,27 @@ Recipes that can be done using the crafting table.
 </tr>
 <tr>
 <td>Flint Knife</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807142705548492800/knife.png"><br>Flint Shard + Stick, shaped</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/tools/flint/knife.png"><br>Flint Shard + Stick, shaped</td>
 <td>Copper Helmet</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807143533696778270/helmet.png"><br>5 Copper Ingots, shaped</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/armor/helmet.png"><br>5 Copper Ingots, shaped</td>
 </tr>
 <tr>
 <td>Flint Axe</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807142704009183242/axe.png"><br>Flint Shard + Lashing +<br>Stick, shaped</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/tools/flint/axe.png"><br>Flint Shard + Lashing +<br>Stick, shaped</td>
 <td>Copper Chestplate</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807143531852070912/chestplate.png"><br>8 Copper Ingots, shaped</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/armor/chestplate.png"><br>8 Copper Ingots, shaped</td>
 </tr>
 <tr>
 <td>Flint Pickaxe</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807142707414827008/pick.png"><br>2 Flint Shards + Lashing +<br>2 Sticks, shaped</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/tools/flint/pick.png"><br>2 Flint Shards + Lashing +<br>2 Sticks, shaped</td>
 <td>Copper Leggings</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807143535454715924/leggings.png"><br>7 Copper Ingots + Stick, shaped</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/armor/leggings.png"><br>7 Copper Ingots + Stick, shaped</td>
 </tr>
 <tr>
 <td>Flint Saw</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807142709029765140/saw.png"><br>2 Flint Shards + Lashing +<br>2 Sticks, shaped</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/tools/flint/saw.png"><br>2 Flint Shards + Lashing +<br>2 Sticks, shaped</td>
 <td>Copper Boots</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807143530198859806/boots.png"><br>4 Copper Ingots, shaped</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/armor/boots.png"><br>4 Copper Ingots, shaped</td>
 </tr>
 </table>
 
@@ -98,43 +98,43 @@ Recipes that can be done using the crafting table.
 </tr>
 <tr>
 <td>Copper Sword</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807139092088487946/sword.png"><br>2 Copper Ingots + Stick, shaped</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/tools/copper/sword.png"><br>2 Copper Ingots + Stick, shaped</td>
 <td>Iron Knife</td>
 <td><img src="https://media.discordapp.net/attachments/807114433787854868/807140383539593266/knife.png"><br>Iron Ingot + Stick, shaped</td>
 </tr>
 <tr>
 <td>Copper Knife</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807139085251510272/knife.png"><br>Copper Ingot + Stick, shaped</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/tools/copper/knife.png"><br>Copper Ingot + Stick, shaped</td>
 <td>Iron Saw</td>
 <td><img src="https://media.discordapp.net/attachments/807114433787854868/807140385231077386/saw.png"><br>2 Iron Ingots + 3 Sticks, shaped</td>
 </tr>
 <tr>
 <td>Copper Shovel</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807139090252038154/shovel.png"><br>1 Copper Ingot + 2 Sticks, shaped</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/tools/copper/shovel.png"><br>1 Copper Ingot + 2 Sticks, shaped</td>
 <td>Golden Knife</td>
 <td><img src="https://media.discordapp.net/attachments/807114433787854868/807141420199706644/knife.png"><br>Gold Ingot + Stick, shaped</td>
 </tr>
 <tr>
 <td>Copper Pickaxe</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807139087131607060/pick.png"><br>3 Copper Ingots + 2 Sticks, shaped</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/tools/copper/pick.png"><br>3 Copper Ingots + 2 Sticks, shaped</td>
 <td>Golden Saw</td>
 <td><img src="https://media.discordapp.net/attachments/807114433787854868/807141422422949918/saw.png"><br>2 Gold Ingots + 3 Sticks, shaped</td>
 </tr>
 <tr>
 <td>Copper Axe</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807139082501095424/axe.png"><br>3 Copper Ingots + 2 Sticks, shaped</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/tools/copper/axe.png"><br>3 Copper Ingots + 2 Sticks, shaped</td>
 <td>Diamond Knife</td>
 <td><img src="https://media.discordapp.net/attachments/807114433787854868/807141466739965952/knife.png"><br>Diamond + Stick, shaped</td>
 </tr>
 <tr>
 <td>Copper Saw</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807139088582967306/saw.png"><br>2 Copper Ingots + 3 Sticks, shaped</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/tools/copper/saw.png"><br>2 Copper Ingots + 3 Sticks, shaped</td>
 <td>Diamond Saw</td>
 <td><img src="https://media.discordapp.net/attachments/807114433787854868/807141468619014154/saw.png"><br>2 Diamonds + 3 Sticks, shaped</td>
 </tr>
 <tr>
 <td>Copper Hoe</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807139083716657162/hoe.png"><br>2 Copper Ingots + 2 Sticks, shaped</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/tools/copper/hoe.png"><br>2 Copper Ingots + 2 Sticks, shaped</td>
 </tr>
 </table>
 
@@ -151,13 +151,13 @@ Items that can be obtained from smelting from furnace.
 <td>Andesite</td>
 <td><img src="https://media.discordapp.net/attachments/807114433787854868/807155107908288552/andesite.png"><br>Andesite Cobblestone</td>
 <td>Copper Ingot*</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807152690286952488/copper_ingot.png"><br>Copper Ore</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/smelting/copper_ingot.png"><br>Copper Ore</td>
 </tr>
 <tr>
 <td>Diorite</td>
 <td><img src="https://media.discordapp.net/attachments/807114433787854868/807155109586272316/diorite.png"><br>Diorite Cobblestone</td>
 <td>Copper Nugget*</td>
-<td><img src="https://media.discordapp.net/attachments/807114433787854868/807152480773079110/smelt.gif"><br>Any copper tool/armor</td>
+<td><img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/smelting/smelt.gif"><br>Any copper tool/armor</td>
 </tr>
 <tr>
 <td>Granite</td>
