@@ -69,10 +69,10 @@ Wooden and stone tools are disabled, and copper tools are born. Copper tools are
 
 <details><summary>Show images</summary>
 <p align="center">
-<img src="https://media.discordapp.net/attachments/669587583034064919/806902287707406387/copper.gif" width="50%">
-<img src="https://media.discordapp.net/attachments/669587583034064919/806903374066221086/7aZpRuTEuU.gif" width="50%">
-<img src="https://media.discordapp.net/attachments/669587583034064919/806903925604220938/bSDDgHwBwD.gif" width="50%">
-<img src="https://media.discordapp.net/attachments/669587583034064919/806905169983307806/armor.gif" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/copper1.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/copper2.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/copper3.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/copper4.gif?raw=true" width="50%">
 </p>
 </details>
 
