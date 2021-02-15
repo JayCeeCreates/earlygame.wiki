@@ -48,7 +48,7 @@ Copper is as common as iron. You can mine a copper ore using just a makeshift pi
 * Copper Ore
 * Copper Block
 
-<p align="center"><img src="https://media.discordapp.net/attachments/807114433787854868/807114549722742834/copper_block.png"></p>
+<p align="center"><img src="https://media.discordapp.net/attachments/807114433787854868/810853231160066118/copper.png"></p>
 
 <a name="items"><h2>Items</h2></a>
 
@@ -87,7 +87,7 @@ The copper ingot is a product of smelted copper ore and can be used to craft a v
 * Copper Ingot
 * Copper Nugget
 
-<p align="center"><img src="https://media.discordapp.net/attachments/807114433787854868/807114551119839322/copper_items.png"></p>
+<p align="center"><img src="https://media.discordapp.net/attachments/807114433787854868/810853457292034098/copper.png"></p>
 
 <a name="tools"><h2>Tools</h2></a>
 
@@ -114,7 +114,7 @@ Copper tools are tiered exactly with the stone tools and thus cannot be used to 
 * Copper Saw
 * Copper Hoe
 
-<p align="center"><img src="https://media.discordapp.net/attachments/807114433787854868/807115805565124658/copper_tools.png"></p>
+<p align="center"><img src="https://media.discordapp.net/attachments/807114433787854868/810854422434807868/copper_tools.png"></p>
 
 <a name="tools3"><h3>Copper armor</h3></a>
 
@@ -125,7 +125,7 @@ Copper armor is set to be stronger than golden armor but weaker than iron armor.
 * Copper Leggings _(Durability: 165; Protection: +4 Armor)_
 * Copper Boots _(Durability: 143; Protection: +1 Armor)_
 
-<p align="center"><img src="https://media.discordapp.net/attachments/807114433787854868/807114549022031902/copper_armor.png"></p>
+<p align="center"><img src="https://media.discordapp.net/attachments/807114433787854868/810853763157196860/copper_armor.png"></p>
 
 <a name="tools4"><h3>Vanilla materials</h3></a>
 
