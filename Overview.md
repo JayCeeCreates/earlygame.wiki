@@ -18,7 +18,7 @@ Well, if you've used _No Tree Punching_ and/or _Natural Progression_, you would 
 
 <a name="rock"><h2>Sticks and stones everywhere.</h2></a>
 
-You spawn in the new world, and you immediately see a lot of rocks and sticks around you. They naturally spawn on the surface as the world is being generated. You can use them, along with flint that you get from gravel, to get started on your journey.
+You spawn in the new world, and you immediately see a lot of rocks and sticks around you. They naturally spawn on the surface as the world is being generated. You can use them, along with flint that you get from gravel or dirt, to get started on your journey.
 
 <details><summary>Show images</summary>
 <p align="center">
