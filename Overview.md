@@ -22,32 +22,32 @@ You spawn in the new world, and you immediately see a lot of rocks and sticks ar
 
 <details><summary>Show images</summary>
 <p align="center">
-<img src="https://media.discordapp.net/attachments/669587583034064919/806882173730422784/2021-02-04_21.37.32.png" width="50%">
-<img src="https://media.discordapp.net/attachments/669587583034064919/806882184262451210/2021-02-04_21.37.44.png" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/overview/1/a.png?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/overview/1/b.png?raw=true" width="50%">
 </p>
 </details>
 
 <a name="craft"><h2>Use flint to craft makeshift tools.</h2></a>
 
-After getting flint, you can use it on top of any stone material to knap it. Starting from a knife, you can craft makeshift tools! Crafting guide can be found [here](https://github.com/JayCeeCreates/earlygame/wiki/05-Recipes).
+After getting flint, you can use it on top of any stone material to knap it. Starting from a knife, you can craft makeshift tools! You can also make flint shards by using a knife on a rock block while sneaking. Crafting guide can be found [here](https://github.com/JayCeeCreates/earlygame/wiki/05-Recipes).
 
 <details><summary>Show images</summary>
 <p align="center">
-<img src="https://media.discordapp.net/attachments/669587583034064919/806885882656981022/flint.gif" width="50%">
-<img src="https://media.discordapp.net/attachments/669587583034064919/806887238948093982/craft.gif" width="50%">
-<img src="https://media.discordapp.net/attachments/669587583034064919/806889161835413565/fiber.gif" width="50%">
-<img src="https://media.discordapp.net/attachments/669587583034064919/806890365826367518/2021-02-04_22.14.00.png" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/overview/2/a.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/overview/2/b.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/overview/2/c.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/overview/2/d.png?raw=true" width="50%">
 </p>
 </details>
 
 <a name="tool"><h2>You need the right tools to do the job.</h2></a>
 
-We removed the most important mechanic on early-game Minecraft: punching wood. You accumulate damage as you continue, so best craft a proper tool to get the job done. Of course, you wouldn't be dumb enough to keep punching stone, would ya?
+We removed the most important mechanic on early game Minecraft: punching wood. You accumulate damage as you continue, so best craft a proper tool to get the job done. Of course, you wouldn't be dumb enough to keep punching stone, would ya?
 
 <details><summary>Show images</summary>
 <p align="center">
-<img src="https://media.discordapp.net/attachments/669587583034064919/806894367667126272/wood.gif" width="50%">
-<img src="https://media.discordapp.net/attachments/669587583034064919/806893486980333568/wood2.gif" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/overview/3/a.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/overview/3/b.gif?raw=true" width="50%">
 </p>
 </details>
 
@@ -58,21 +58,21 @@ You don't have to craft a log into planks. Use your axe and interact with the wo
 
 <details><summary>Show images</summary>
 <p align="center">
-<img src="https://media.discordapp.net/attachments/807114433787854868/807587343657205790/w4LsHj4DZ2.gif" width="50%">
-<img src="https://media.discordapp.net/attachments/807114433787854868/807588922653147176/YxlXnEAtKH.gif" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/overview/4/a.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/overview/4/b.gif?raw=true" width="50%">
 </p>
 </details>
 
 <a name="copper"><h2>Make use of copper.</h2></a>
 
-Wooden and stone tools are disabled, and copper tools are born. Copper tools are tiered exactly like the stone tools. This way, copper tools would feel like they actually have a use in early-game other than just a substitute for iron. Oh, and copper armor as well. The set is durable enough to be an early-game armor. You can find copper ores on the same level as iron ores.
+Wooden and stone tools are disabled, and copper tools are born. Copper tools are tiered exactly like the stone tools. This way, copper tools would feel like they actually have a use in early game other than just a substitute for iron. Oh, and copper armor as well. The set is durable enough to be an early game armor. You can find copper ores on the same level as iron ores.
 
 <details><summary>Show images</summary>
 <p align="center">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/copper1.gif?raw=true" width="50%">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/copper2.gif?raw=true" width="50%">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/copper3.gif?raw=true" width="50%">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/copper4.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/overview/5/a.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/overview/5/b.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/overview/5/c.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/overview/5/d.gif?raw=true" width="50%">
 </p>
 </details>
 
@@ -82,10 +82,10 @@ Some values of the mod are configurable. From making ground blocks slower to dig
 
 <details><summary>Show images</summary>
 <p align="center">
-<img src="https://media.discordapp.net/attachments/669587583034064919/806905635269771324/2021-02-04_23.14.21.png" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/master/wiki_resources/overview/6/a.png?raw=true" width="50%">
 </p>
 </details>
 
 ***
 
-Of course, this mod is in its infancy, so if you'd like something to add or improve to enhance your early-game experience, you can do so by telling me in the <a href="https://github.com/JayCeeCreates/earlygame/issues">issues</a> section.
+Of course, this mod is in its infancy, so if you'd like something to add or improve to enhance your early game experience, you can do so by telling me in the <a href="https://github.com/JayCeeCreates/earlygame/issues">issues</a> section.
