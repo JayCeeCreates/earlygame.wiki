@@ -9,6 +9,7 @@
 <a href="https://github.com/JayCeeCreates/earlygame/blob/master/LICENSE"><img src="https://img.shields.io/github/license/jayceecreates/earlygame?style=for-the-badge"></a>
 <img src="https://img.shields.io/badge/mc%20version-1.16.x-brightgreen?style=for-the-badge">
 <img src="https://img.shields.io/badge/mod%20version-1.0.0-yellow?style=for-the-badge">
-<a href="https://fabricmc.net"><img src="https://img.shields.io/badge/modloader-fabric-blue?style=for-the-badge"></a>
+<a href="https://fabricmc.net"><img src="https://img.shields.io/badge/modloader-fabric-blue?style=for-the-badge"></a><br>
+<a href="https://www.paypal.com/cgi-bin/webscr?return=https://github.com/JayCeeCreates/earlygame/wiki&amp;cn=Add+special+instructions+to+the+addon+author()&amp;business=jaycee.creates%40gmail.com&amp;bn=PP-DonationsBF:btn_donateCC_LG.gif:NonHosted&amp;cancel_return=https://github.com/JayCeeCreates/earlygame/wiki&amp;lc=US&amp;item_name=EarlyGame+(from+github.com)&amp;cmd=_donations&amp;rm=1&amp;no_shipping=1&amp;currency_code=USD" target="_blank"><img src="https://vetsupportusa.com/wp-content/uploads/donate-paypal-main-1.png" width=30%></a>
 </p>
 
