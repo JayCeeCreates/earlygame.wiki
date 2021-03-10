@@ -104,7 +104,7 @@ These are makeshift tools that you make using sticks, flint shards, and some las
 
 <a name="tools2"><h3>Primitive tools</h3></a>
 
-Primitive tools are those that are made of pure sticks and lashings. They serve as early game counterparts of flint and steel and bow and arrow, respectively.
+Primitive tools are those that are made of pure sticks and lashings. They serve as early game counterparts of flint and steel and bow and arrow, respectively. The fire starter behaves like a flint and steel, but there's a random chance that the fire will actually start. Using a slingshot is the same as using a bow, but you use any type of rock as ammo.
 
 * Fire Starter
 * Slingshot
