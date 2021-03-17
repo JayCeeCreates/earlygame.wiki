@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">EarlyGame</h1>
-<p align="center">EarlyGame is a Fabric mod focusing on changing early game aspects to make the game feel more "realistic". This wiki will provide a detailed description and will guide you on the usage of this mod. EarlyGame is in its early phases, future additions will be detailed in this wiki. Community contributions are welcome!</p>
+<p align="center">EarlyGame is a Fabric mod focusing on changing early game aspects to make the game feel more "realistic". This wiki will provide a detailed description and will guide you on the usage of this mod. Community contributions are welcome!</p>
 
 <p align="center">
 <a href="https://github.com/JayCeeCreates/earlygame/blob/master/LICENSE"><img src="https://img.shields.io/github/license/jayceecreates/earlygame?style=for-the-badge"></a>
