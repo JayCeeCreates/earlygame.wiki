@@ -9,14 +9,14 @@ Not too much, but not too little. Here is the list.
 <li><a href="#blocks">Blocks</a></li>
 <ul>
 <li><a href="#blocks1">Cobblestone variants</a></li>
-<li><a href="#blocks2">Copper ore and block</a></li>
+<li><a href="#blocks2">Copper ore and block (1.16)</a></li>
 </ul>
 <li><a href="#items">Items</a></li>
 <ul>
 <li><a href="#items1">Rocks</a></li>
 <li><a href="#items2">Plant fiber and lashing</a></li>
 <li><a href="#items3">Flint shards</a></li>
-<li><a href="#items4">Copper ingots and nuggets</a></li>
+<li><a href="#items4">Copper ingots (1.16) and nuggets</a></li>
 </ul>
 <li><a href="#tools">Tools</a></li>
 <ul>
@@ -41,7 +41,7 @@ Andesite, diorite, and granite cobblestones are available. They basically serve 
 
 <p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/blocks_and_items/blocks/cobblestone.png?raw=true"></p>
 
-<a name="blocks2"><h3>Copper ore and block</h3></a>
+<a name="blocks2"><h3>Copper ore and block (1.16)</h3></a>
 
 Copper is as common as iron. You can mine a copper ore using just a makeshift pickaxe. Smelt a copper ore and you'll get an ingot. Combine all nine of them and you'll get a block. Simple logic.
 
@@ -80,7 +80,7 @@ These are obtained by knapping flint on any stone material (interacting with the
 
 <p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/blocks_and_items/items/flint_shard.png?raw=true"></p>
 
-<a name="items4"><h3>Copper ingots and nuggets</h3></a>
+<a name="items4"><h3>Copper ingots (1.16) and nuggets</h3></a>
 
 The copper ingot is a product of smelted copper ore and can be used to craft a variety of tools and armor. An ingot can be turned into 9 nuggets and vice versa.
 
