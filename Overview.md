@@ -22,8 +22,8 @@ You spawn in the new world, and you immediately see a lot of rocks and sticks ar
 
 <details><summary>Show images</summary>
 <p align="center">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/overview/1/a.png?raw=true" width="50%">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/overview/1/b.png?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/overview/1/a.png?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/overview/1/b.png?raw=true" width="50%">
 </p>
 </details>
 
@@ -33,10 +33,10 @@ After getting flint, you can use it on top of any stone material to knap it. Sta
 
 <details><summary>Show images</summary>
 <p align="center">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/overview/2/a.gif?raw=true" width="50%">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/overview/2/b.gif?raw=true" width="50%">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/overview/2/c.gif?raw=true" width="50%">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/overview/2/d.png?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/overview/2/a.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/overview/2/b.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/overview/2/c.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/overview/2/d.png?raw=true" width="50%">
 </p>
 </details>
 
@@ -46,8 +46,8 @@ We removed the most important mechanic on early game Minecraft: punching wood. Y
 
 <details><summary>Show images</summary>
 <p align="center">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/overview/3/a.gif?raw=true" width="50%">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/overview/3/b.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/overview/3/a.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/overview/3/b.gif?raw=true" width="50%">
 </p>
 </details>
 
@@ -58,8 +58,8 @@ You don't have to craft a log into planks. Use your axe and interact with the wo
 
 <details><summary>Show images</summary>
 <p align="center">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/overview/4/a.gif?raw=true" width="50%">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/overview/4/b.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/overview/4/a.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/overview/4/b.gif?raw=true" width="50%">
 </p>
 </details>
 
@@ -69,10 +69,10 @@ Wooden and stone tools are disabled, and copper tools are born. Copper tools are
 
 <details><summary>Show images</summary>
 <p align="center">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/overview/5/a.gif?raw=true" width="50%">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/overview/5/b.gif?raw=true" width="50%">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/overview/5/c.gif?raw=true" width="50%">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/overview/5/d.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/overview/5/a.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/overview/5/b.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/overview/5/c.gif?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/overview/5/d.gif?raw=true" width="50%">
 </p>
 </details>
 
@@ -82,7 +82,7 @@ Some values of the mod are configurable. From making ground blocks slower to dig
 
 <details><summary>Show images</summary>
 <p align="center">
-<img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/overview/6/a.png?raw=true" width="50%">
+<img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/overview/6/a.png?raw=true" width="50%">
 </p>
 </details>
 

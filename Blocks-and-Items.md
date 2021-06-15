@@ -39,7 +39,7 @@ Andesite, diorite, and granite cobblestones are available. They basically serve 
 * Diorite Cobblestone
 * Granite Cobblestone
 
-<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/blocks_and_items/blocks/cobblestone.png?raw=true"></p>
+<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/blocks_and_items/blocks/cobblestone.png?raw=true"></p>
 
 <a name="blocks2"><h3>Copper ore and block</h3></a>
 
@@ -48,7 +48,7 @@ Copper is as common as iron. You can mine a copper ore using just a makeshift pi
 * Copper Ore
 * Copper Block
 
-<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/blocks_and_items/blocks/copper.png?raw=true"></p>
+<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/blocks_and_items/blocks/copper.png?raw=true"></p>
 
 <a name="items"><h2>Items</h2></a>
 
@@ -63,7 +63,7 @@ These are found lying around the world. You can collect them using either the le
 * Sandstone Rock
 * Red Sandstone Rock
 
-<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/blocks_and_items/items/rocks.png?raw=true"></p>
+<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/blocks_and_items/items/rocks.png?raw=true"></p>
 
 <a name="items2"><h3>Plant fiber and lashing</h3></a>
 
@@ -72,13 +72,13 @@ Plant fibers can be obtained by cutting the grass using a knife. Combine four of
 * Plant Fiber
 * Lashing
 
-<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/blocks_and_items/items/plant_fiber.png?raw=true"></p>
+<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/blocks_and_items/items/plant_fiber.png?raw=true"></p>
 
 <a name="items3"><h3>Flint shards</h3></a>
 
 These are obtained by knapping flint on any stone material (interacting with the top of the stone while holding flint). These can be used to craft flint tools.
 
-<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/blocks_and_items/items/flint_shard.png?raw=true"></p>
+<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/blocks_and_items/items/flint_shard.png?raw=true"></p>
 
 <a name="items4"><h3>Copper ingots and nuggets</h3></a>
 
@@ -87,7 +87,7 @@ The copper ingot is a product of smelted copper ore and can be used to craft a v
 * Copper Ingot
 * Copper Nugget
 
-<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/blocks_and_items/items/copper.png?raw=true"></p>
+<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/blocks_and_items/items/copper.png?raw=true"></p>
 
 <a name="tools"><h2>Tools</h2></a>
 
@@ -100,7 +100,7 @@ These are makeshift tools that you make using sticks, flint shards, and some las
 * Flint Knife
 * Flint Saw
 
-<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/blocks_and_items/tools/flint.png?raw=true"></p>
+<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/blocks_and_items/tools/flint.png?raw=true"></p>
 
 <a name="tools2"><h3>Primitive tools</h3></a>
 
@@ -109,7 +109,7 @@ Primitive tools are those that are made of pure sticks and lashings. They serve 
 * Fire Starter
 * Slingshot
 
-<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/blocks_and_items/tools/primitive.png?raw=true"></p>
+<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/blocks_and_items/tools/primitive.png?raw=true"></p>
 
 <a name="tools3"><h3>Copper tools</h3></a>
 
@@ -123,7 +123,7 @@ Copper tools are tiered exactly with the stone tools and thus cannot be used to 
 * Copper Saw
 * Copper Hoe
 
-<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/blocks_and_items/tools/copper_tools.png?raw=true"></p>
+<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/blocks_and_items/tools/copper_tools.png?raw=true"></p>
 
 <a name="tools4"><h3>Copper armor</h3></a>
 
@@ -134,7 +134,7 @@ Copper armor is set to be stronger than golden armor but weaker than iron armor.
 * Copper Leggings _(Durability: 165; Protection: +4 Armor)_
 * Copper Boots _(Durability: 143; Protection: +1 Armor)_
 
-<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/blocks_and_items/tools/copper_armor.png?raw=true"></p>
+<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/blocks_and_items/tools/copper_armor.png?raw=true"></p>
 
 <a name="tools5"><h3>Vanilla materials</h3></a>
 
@@ -149,4 +149,4 @@ Knives and saws are new tools added for vanilla materials as well. They basicall
 * Netherite Knife
 * Netherite Saw
 
-<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/main/wiki_resources/blocks_and_items/tools/vanilla.png?raw=true"></p>
+<p align="center"><img src="https://github.com/JayCeeCreates/earlygame/blob/resources/wiki_resources/blocks_and_items/tools/vanilla.png?raw=true"></p>
