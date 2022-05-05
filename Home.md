@@ -1,4 +1,8 @@
 <p align="center">
+**TODO:** wiki outdated pls update
+</p>
+
+<p align="center">
   <img width="384" height="384" src="https://cdn.discordapp.com/attachments/669587583034064919/753223254474227762/icon.png">
 </p>
 
